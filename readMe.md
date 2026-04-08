@@ -12,15 +12,15 @@ This project is a modern and responsive portfolio website developed as the final
 
 ## 🚀 Features
 
-- ⚛️ Built with **React (Functional Components & Hooks)**
-- 🎨 UI built using **Chakra UI**
-- 📝 Form handling with **Formik**
-- ✅ Form validation using **Yup**
-- 🔔 Global alert system using **React Context API (Provider pattern)**
-- ⏳ Simulated API calls using a custom hook
-- 📱 Responsive layout and clean UI
-- 🔄 Smooth scrolling navigation between sections
-- 🎯 Dynamic header behavior (hide/show on scroll)
+- Built with **React (Functional Components & Hooks)**
+- UI built using **Chakra UI**
+- Form handling with **Formik**
+- Form validation using **Yup**
+- Global alert system using **React Context API (Provider pattern)**
+- Simulated API calls using a custom hook
+- Responsive layout and clean UI
+- Smooth scrolling navigation between sections
+- Dynamic header behavior (hide/show on scroll)
 
 ---
 
@@ -119,11 +119,3 @@ element.scrollIntoView({ behavior: "smooth" });
 - Yup
 - JavaScript (ES6+)
 - FontAwesome Icons
-
-## 💡 What I Learned
-
-- Advanced React patterns (hooks, context, custom hooks)
-- Managing global state with Context API
-- Building scalable and reusable components
-- Handling forms and validation professionally
-- Creating responsive and user-friendly UI

@@ -6,7 +6,7 @@ This project is a modern and responsive portfolio website developed as the final
 
 ## 📸 Demo
 
-👉 See the website [here](https://delaramdoroud.github.io/responsive-portfolio-website/)
+👉 See the website [here](https://delaramdoroud.github.io/react-portfolio-website/)
 
 ---
 
